@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+  <html lang="pt-BR">
+  <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Aula ao vivo | 21 Mensagens</title>
+  <meta property="og:title" content="🔴 Aula ao vivo: 21 Mensagens com a Carol Lemos">
+  <meta property="og:description" content="Toque para entrar na sala.">
+  <style>
+    body{margin:0;min-height:100vh;display:grid;place-items:center;font:17px/1.5 system-ui,sans-serif;background:#111;color:#fff;text-align:center;padding:24px}
+    a{display:inline-block;margin:20px 0 12px;padding:16px 32px;border-radius:999px;background:#1a73e8;color:#fff;font-weight:700;text-decoration:none}
+    small{color:#aaa}
+  </style>
+  </head>
+  <body>
+  <main>
+    <h1>Entrando na aula</h1>
+    <p>Se a sala não abrir sozinha, toque no botão.</p>
+    <a id="entrar" href="https://meet.google.com/xxx-xxxx-xxx">Entrar na aula</a><br>
+    <small>No celular, a aula abre no app Google Meet.</small>
+  </main>
+  <script>
+    // Troque só esta linha a cada aula.
+    const MEET = 'https://meet.google.com/xxx-xxxx-xxx';
+    document.getElementById('entrar').href = MEET;
+    location.replace(MEET);
+  </script>
+  </body>
+  </html>
